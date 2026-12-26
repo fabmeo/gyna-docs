@@ -17,10 +17,6 @@ Prima di scrivere, dai un'occhiata alle [domande frequenti](guida/domande-freque
 
 **Non inviare** backup, passphrase, PIN o schermate con i tuoi dati finanziari: non servono e nessuno te li chiederà.
 
-## Abbonamenti e rimborsi
-
-Abbonamenti, pagamenti e rimborsi si gestiscono da Google Play. Se un acquisto non risulta attivo, prova prima **Ripristina acquisti** nella schermata dei piani.
-
 ## Richieste sulla privacy
 
 Usa lo stesso contatto. I dettagli sono nella [privacy policy](privacy.md).

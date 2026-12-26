@@ -48,5 +48,4 @@ Una spesa scaduta e non confermata pesa ancora sulla previsione; un'entrata scad
 ## Cosa considerare
 
 - La previsione non indovina le spese di tutti i giorni: per quelle c'è il margine.
-- La conferma di un'entrata conta nelle 3 entrate mensili del piano Free.
 - Le previste sono nel backup cifrato `.enc`, non nell'export CSV.

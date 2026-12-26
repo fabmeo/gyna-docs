@@ -16,23 +16,9 @@ Gyna registra spese ed entrate in pochi secondi. I tuoi movimenti restano cifrat
 - [Seguire prestiti, saldi e spese periodiche](prestiti-saldi-periodiche.md).
 - [Esportare, importare e fare backup](export-import-backup.md).
 
-## Piani
+## Quanto costa
 
-| Funzione | Free | Premium | Ultimate |
-|---|---|---|---|
-| Spese | illimitate | illimitate | illimitate |
-| Entrate al mese | 3 | illimitate | illimitate |
-| Spese retrodatate al mese | 3 | 6 | illimitate |
-| Prelievi bancomat al mese | 4 | illimitati | illimitati |
-| Spese periodiche attive | 3 | 10 | illimitate |
-| Prestiti aperti | 3 | 5 | illimitati |
-| Conti bancari | 1 | 2 | illimitati |
-| Export del bilancio annuo | 3 all'anno | 12 all'anno | illimitati |
-| Export CSV e backup cifrato manuale | sì | sì | sì |
-| Export PDF, nuove categorie, temi extra | no | sì | sì |
-| Backup cifrato automatico | no | sì | sì |
-
-Se torni a un piano inferiore non perdi nulla: lo storico resta, i limiti valgono solo per i nuovi inserimenti.
+Gyna è gratuita. Non ci sono pubblicità, abbonamenti o acquisti, e nessun limite al numero di movimenti, conti, prestiti o spese periodiche.
 
 ## Da dove iniziare
 

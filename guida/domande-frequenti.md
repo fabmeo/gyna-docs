@@ -5,13 +5,9 @@ permalink: /guida/domande-frequenti/
 
 # Domande frequenti
 
-## Ho superato il limite di entrate del piano Free: perdo i dati?
+## Gyna è davvero gratuita?
 
-No. Lo storico resta leggibile ed esportabile. Il limite di 3 entrate al mese vale solo per i nuovi inserimenti.
-
-## Perché non riesco a registrare un'altra spesa nel passato?
-
-Hai raggiunto il limite del mese: 3 spese retrodatate con Free, 6 con Premium. Con Ultimate non c'è limite. Le spese con la data di oggi non contano.
+Sì: nessun costo, nessuna pubblicità, nessun limite.
 
 ## Il backup automatico mi salva se disinstallo l'app?
 
@@ -27,24 +23,14 @@ Se è ancora salvata sul telefono con cui hai creato il backup, lì il file si a
 2. Salvalo fuori dal telefono, per esempio su Drive.
 3. Sul nuovo telefono apri **Impostazioni** e tocca **Ripristina .enc**.
 
-## Ho acquistato un piano ma non risulta attivo
-
-Tocca **Ripristina acquisti** nella schermata dei piani, con lo stesso account Google Play usato per l'acquisto. Se non basta, scrivi al [supporto](../supporto.md).
-
-## Come annullo l'abbonamento?
-
-Da Google Play, nella sezione degli abbonamenti. Disinstallare l'app non lo annulla.
-
 ## Gyna invia i miei dati a qualcuno?
 
-I tuoi movimenti, importi, note e saldi no. Alcuni servizi ricevono però dati tecnici:
-
-- **RevenueCat e Google Play**, per sapere quale piano è attivo, anche se non hai acquistato nulla;
-- **Google Analytics**, per le statistiche di utilizzo, solo se accetti;
-- **Google AdMob**, per gli annunci con premio.
-
-Rifiutare statistiche e annunci non blocca nessuna funzione dell'app. I dettagli sono nella [privacy policy](../privacy.md).
+No. L'app non invia nulla: movimenti, importi, note e saldi restano sul telefono. Escono solo i file che decidi tu di esportare o condividere. I dettagli sono nella [privacy policy](../privacy.md).
 
 ## Come cancello tutto?
 
 Usa **Pulisci tutto** nelle Impostazioni. L'app conserva una copia cifrata interna, così puoi tornare indietro. Per eliminare anche quella, disinstalla l'app.
+
+## Non trovo la risposta. A chi scrivo?
+
+Vedi la pagina di [supporto](../supporto.md).

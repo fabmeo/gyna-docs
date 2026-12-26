@@ -20,8 +20,6 @@ permalink: /guida/aggiungi-e-home/
 2. Scegli data e ora nel passato.
 3. Salva: il movimento va nel giorno scelto.
 
-Ogni mese puoi registrare nel passato 3 spese con Free, 6 con Premium e quante vuoi con Ultimate.
-
 ## Metti in programma un movimento futuro
 
 Scegli una data futura dallo stesso calendario: la voce resta prevista finché non la confermi. Vedi [Previsioni](previsioni.md).
@@ -40,7 +38,3 @@ Scegli una data futura dallo stesso calendario: la voce resta prevista finché n
 Scrivi nella barra con la lente. La ricerca guarda tutto lo storico, non solo il mese aperto, e trova voci, sezioni, note e importi: `12` trova 12,00 ma anche 112,50.
 
 Se hai movimenti di più anni puoi restringere la ricerca a un anno. Compaiono al massimo 200 risultati: se sono di più, aggiungi un dettaglio. Tocca la X per tornare alla Home.
-
-## Limite di entrate nel piano Free
-
-Con Free registri 3 entrate al mese. Raggiunto il limite l'app propone un piano superiore; quello che hai già registrato resta leggibile ed esportabile. Se gli annunci con premio sono disponibili, puoi guardarne uno per ottenere un'operazione in più.

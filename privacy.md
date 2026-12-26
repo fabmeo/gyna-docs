@@ -13,93 +13,41 @@ permalink: /privacy/
 
 **Contatto privacy:** [DA COMPILARE: indirizzo e-mail]
 
-Gyna è un'applicazione per il tracciamento delle spese personali. Movimenti,
-conti, saldi, prestiti, note e categorie restano **sul tuo dispositivo**: Gyna
-non ha account né server propri e non riceve questi dati.
-
-Alcune funzioni usano però servizi di terzi, che ricevono dati tecnici. Sono
-descritti qui sotto, uno per uno.
-
-### In sintesi
-
-| Servizio | A cosa serve | Quando si attiva |
-|---|---|---|
-| RevenueCat e Google Play | abbonamenti e verifica del piano | aprendo l'inserimento rapido o le Impostazioni, anche senza acquisti |
-| Google Analytics 4 | statistiche di utilizzo | solo se accetti |
-| Google Mobile Ads (AdMob) | annunci con premio | stato del consenso: aprendo le Impostazioni o un'offerta premio; annuncio: solo se scegli di guardarlo |
+Gyna è un'applicazione per tenere traccia delle spese personali. **Non raccoglie
+e non invia dati**: movimenti, conti, saldi, prestiti, note e categorie restano
+sul tuo dispositivo. Non ci sono account, server, pubblicità, acquisti né
+statistiche di utilizzo.
 
 ### Dati sul dispositivo
 
 - Il database è cifrato (SQLCipher, AES-256). La chiave è custodita
   nell'archivio protetto del sistema operativo.
-- Le funzioni principali funzionano senza connessione a internet.
-- I file che esporti (CSV, PDF, `.ods`) e i backup `.enc` escono
-  dall'app solo se scegli tu di condividerli o salvarli altrove. CSV, PDF e
-  `.ods` non sono cifrati.
+- Tutte le funzioni operano senza connessione a internet.
+- **File esportati e backup:** CSV, PDF, `.ods` e backup `.enc` escono dall'app
+  solo se scegli tu di condividerli o salvarli altrove. CSV, PDF e `.ods` non
+  sono cifrati. Se li salvi in un servizio cloud, valgono le regole di quel
+  servizio.
 - **Calendario:** se aggiungi un prestito al calendario, l'app chiede il
   permesso e crea un evento. Se il tuo calendario è sincronizzato, l'evento
   segue le regole del servizio che usi (ad esempio Google Calendar).
 - **Impronta o volto:** la verifica è svolta dal sistema operativo. Gyna ne
   riceve solo l'esito.
 
-### Abbonamenti (RevenueCat e Google Play)
+### Google Play
 
-- I pagamenti sono gestiti da Google Play. Gyna non riceve i dati della tua
-  carta.
-- Per sapere quale piano è attivo e mostrare i prezzi, l'app contatta
-  RevenueCat **anche se non hai acquistato nulla**. RevenueCat riceve un
-  identificativo casuale dell'utente dell'app, dati tecnici del dispositivo e
-  dell'app, l'indirizzo IP della connessione e, se presente, lo storico degli
-  acquisti dell'app.
-- RevenueCat non riceve importi, note o altri contenuti dei tuoi movimenti.
-- Base giuridica: esecuzione del servizio richiesto e gestione
-  dell'abbonamento.
+Se installi Gyna da Google Play, Google tratta i dati legati al tuo account e
+all'installazione secondo la
+[propria informativa](https://policies.google.com/privacy). Può inoltre mostrare
+a chi sviluppa l'app dati aggregati, come il numero di installazioni, le
+recensioni e gli errori segnalati da Android in base alle impostazioni del
+telefono. Questi dati non contengono i tuoi movimenti.
 
-### Statistiche di utilizzo (facoltative)
+### Se ci scrivi
 
-- Sono **disattivate finché non accetti**, nell'ultimo passo dell'introduzione
-  o da **Impostazioni → Aiutaci a migliorare l'app**.
-- **Cosa viene inviato** a Google Analytics 4: nome della schermata, nome
-  dell'azione, esito di un'operazione, segnalazione che l'app si è chiusa per
-  un errore (senza dettagli dell'errore), piattaforma, versione, lingua e un
-  identificativo casuale creato sul dispositivo. Google registra anche l'ora
-  di ricezione e, come per ogni connessione, riceve l'indirizzo IP.
-- **Non viene mai inviato**: importi, date dei movimenti, note, categorie,
-  saldi, nominativi, identificatori hardware o pubblicitari.
-- Puoi revocare il consenso dallo stesso interruttore: l'identificativo locale
-  viene cancellato e gli invii si fermano.
-- Base giuridica: consenso.
-
-### Annunci con premio (facoltativi)
-
-- Nella versione gratuita, raggiunto un limite mensile di entrate o di spese
-  retrodatate, puoi scegliere di guardare un annuncio per ottenere **una**
-  operazione in più. Nessun annuncio parte da solo.
-- **Nello Spazio economico europeo e dove la legge lo richiede**, l'offerta
-  compare solo dopo il consenso raccolto dal modulo di Google, che apri da
-  **Impostazioni → Annuncio premio**. Dallo stesso punto puoi revocarlo con
-  "Opzioni privacy".
-- **Dove il consenso non è richiesto**, l'offerta può comparire senza il
-  modulo; l'annuncio parte comunque solo se scegli di guardarlo.
-- La libreria di Google non si avvia all'apertura dell'app. Quando apri le
-  Impostazioni o raggiungi un limite con offerta premio, può contattare Google
-  per conoscere lo stato del consenso.
-- Per gli annunci Google può trattare identificatore pubblicitario, indirizzo
-  IP (da cui può stimare la posizione approssimativa), interazioni con
-  l'annuncio e dati diagnostici, anche per finalità proprie. Gyna non gli
-  invia contenuti dei tuoi movimenti.
-- Gyna chiede a Google di trattare **tutti** gli utenti come adolescenti: gli
-  annunci non sono personalizzati.
-- Base giuridica: consenso, dove richiesto.
-
-### Conservazione
-
-- **Sul dispositivo:** finché non cancelli i dati o disinstalli l'app.
-- **Google Analytics 4:** al massimo 14 mesi per i dati associati
-  all'identificativo casuale.
-- **RevenueCat:** per il tempo necessario a gestire gli abbonamenti e gli
-  obblighi collegati.
-- **Google Play e AdMob:** secondo le regole di Google.
+Se scrivi al contatto privacy o al supporto, usiamo il tuo indirizzo e il
+contenuto del messaggio solo per risponderti e li conserviamo per il tempo
+necessario a gestire la richiesta. Non inviare backup, passphrase o dati
+finanziari. Base giuridica: rispondere alla tua richiesta.
 
 ### Cancellazione
 
@@ -108,31 +56,26 @@ descritti qui sotto, uno per uno.
   **una copia cifrata dentro l'app**, per permetterti di tornare indietro.
 - Per eliminare anche questa copia, i backup interni e le impostazioni,
   disinstalla l'app o cancellane i dati dalle impostazioni del dispositivo.
-- I file che hai esportato o condiviso vanno cancellati da te.
-- Disinstallare **non cancella** i dati già ricevuti dai servizi di terzi e
-  **non annulla** l'abbonamento, che si gestisce da Google Play. Per i dati
-  presso RevenueCat o Google Analytics scrivi al contatto privacy. Senza un
-  account, potremmo dover chiedere informazioni per individuarli; se
-  l'identificativo locale è già stato cancellato può non essere possibile.
+- I file che hai esportato o condiviso e gli eventi nel calendario vanno
+  cancellati da te.
 
 ### I tuoi diritti
 
-Puoi chiedere accesso, rettifica, cancellazione, limitazione e portabilità dei
-dati, opporti al trattamento e revocare un consenso in qualsiasi momento,
-scrivendo al contatto privacy. Puoi anche presentare reclamo al
+Non riceviamo i dati che inserisci nell'app: li controlli direttamente tu dal
+dispositivo. Per i messaggi che ci hai inviato puoi chiedere accesso, rettifica,
+cancellazione e limitazione, oppure opporti al trattamento, scrivendo al contatto
+privacy. Puoi anche presentare reclamo al
 [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
-
-RevenueCat e Google possono trattare dati anche fuori dallo Spazio economico
-europeo, con le garanzie indicate nelle rispettive informative:
-[RevenueCat](https://www.revenuecat.com/privacy),
-[Google](https://policies.google.com/privacy).
 
 ### Età
 
-Gyna è destinata a chi ha **almeno 14 anni**, età da cui in Italia si può dare
-da soli il consenso ai servizi digitali. Se nel tuo Paese la soglia è più alta
-e non l'hai raggiunta, statistiche e annunci richiedono il consenso di chi
-esercita la responsabilità genitoriale.
+Gyna è pensata per chi ha **almeno 14 anni**. L'app non chiede l'età e non
+raccoglie dati di nessun utente.
+
+### Modifiche
+
+Se una versione futura introdurrà servizi che trattano dati, questa informativa
+sarà aggiornata **prima** e, dove serve, ti verrà chiesto il consenso.
 
 ## English
 
@@ -140,92 +83,40 @@ esercita la responsabilità genitoriale.
 
 **Privacy contact:** [TO BE FILLED: e-mail address]
 
-Gyna is a personal expense tracking app. Transactions, accounts, balances,
-loans, notes and categories stay **on your device**: Gyna has no accounts or
-servers of its own and does not receive this data.
-
-Some features do use third-party services, which receive technical data. Each
-one is described below.
-
-### At a glance
-
-| Service | Purpose | When it is active |
-|---|---|---|
-| RevenueCat and Google Play | subscriptions and plan verification | when you open quick entry or Settings, even without a purchase |
-| Google Analytics 4 | usage statistics | only if you accept |
-| Google Mobile Ads (AdMob) | rewarded ads | consent status: when you open Settings or a reward offer; ad: only if you choose to watch it |
+Gyna is an app for keeping track of personal expenses. **It does not collect or
+send data**: transactions, accounts, balances, loans, notes and categories stay
+on your device. There are no accounts, servers, ads, purchases or usage
+statistics.
 
 ### Data on your device
 
 - The database is encrypted (SQLCipher, AES-256). The key is kept in the
   operating system's protected storage.
-- Core features work without an internet connection.
-- Files you export (CSV, PDF, `.ods`) and `.enc` backups leave the app
-  only if you choose to share them or save them elsewhere. CSV, PDF and `.ods`
-  files are not encrypted.
+- Every feature works without an internet connection.
+- **Exported files and backups:** CSV, PDF, `.ods` and `.enc` backups leave the
+  app only if you choose to share them or save them elsewhere. CSV, PDF and
+  `.ods` files are not encrypted. If you save them to a cloud service, that
+  service's rules apply.
 - **Calendar:** if you add a loan to your calendar, the app asks for permission
   and creates an event. If your calendar is synced, the event follows the rules
   of the service you use (for example Google Calendar).
 - **Fingerprint or face:** verification is performed by the operating system.
   Gyna only receives the result.
 
-### Subscriptions (RevenueCat and Google Play)
+### Google Play
 
-- Payments are handled by Google Play. Gyna does not receive your card details.
-- To know which plan is active and to show prices, the app contacts RevenueCat
-  **even if you have not purchased anything**. RevenueCat receives a random app
-  user identifier, technical device and app data, the IP address of the
-  connection and, if any, your purchase history in the app.
-- RevenueCat does not receive amounts, notes or any other content of your
-  transactions.
-- Legal basis: performance of the requested service and subscription
-  management.
+If you install Gyna from Google Play, Google processes data about your account
+and the installation under its [own policy](https://policies.google.com/privacy).
+It may also show the developer aggregated data, such as the number of installs,
+reviews and errors reported by Android depending on your phone settings. This
+data does not contain your transactions.
 
-### Usage statistics (optional)
+### If you write to us
 
-- They are **off until you accept**, on the last onboarding step or under
-  **Settings → Help us improve the app** ("Aiutaci a migliorare l'app").
-- **What is sent** to Google Analytics 4: screen name, action name, operation
-  outcome, a signal that the app closed because of an error (without error
-  details), platform, version, language and a random identifier created on the
-  device. Google also records the time of receipt and, as with any connection,
-  receives the IP address.
-- **Never sent**: amounts, transaction dates, notes, categories, balances,
-  names, hardware or advertising identifiers.
-- You can withdraw consent with the same switch: the local identifier is
-  deleted and sending stops.
-- Legal basis: consent.
-
-### Rewarded ads (optional)
-
-- On the free plan, once you reach a monthly limit for income entries or
-  backdated expenses, you may choose to watch an ad to get **one** extra
-  operation. No ad ever starts on its own.
-- **In the European Economic Area and wherever the law requires it**, the offer
-  appears only after consent is collected through Google's form, opened from
-  **Settings → Rewarded ad** ("Annuncio premio"). You can withdraw it from the
-  same place through "Privacy options".
-- **Where consent is not required**, the offer may appear without the form; the
-  ad still starts only if you choose to watch it.
-- Google's library does not start when the app opens. When you open Settings or
-  reach a limit with a reward offer, it may contact Google to learn the consent
-  status.
-- To serve ads, Google may process the advertising identifier, IP address (from
-  which it may estimate approximate location), ad interactions and diagnostic
-  data, including for its own purposes. Gyna does not send it any content of
-  your transactions.
-- Gyna asks Google to treat **all** users as teenagers: ads are not
-  personalised.
-- Legal basis: consent, where required.
-
-### Retention
-
-- **On your device:** until you delete the data or uninstall the app.
-- **Google Analytics 4:** at most 14 months for data associated with the random
-  identifier.
-- **RevenueCat:** for as long as needed to manage subscriptions and related
-  obligations.
-- **Google Play and AdMob:** according to Google's rules.
+If you write to the privacy contact or to support, we use your address and the
+content of your message only to reply, and keep them for as long as needed to
+handle the request. Do not send backups, passphrases or financial data. Legal
+basis: responding to your request.
 
 ### Deletion
 
@@ -234,29 +125,22 @@ one is described below.
   It first saves **an encrypted copy inside the app**, so you can go back.
 - To remove that copy, internal backups and settings too, uninstall the app or
   clear its data from the device settings.
-- Files you exported or shared must be deleted by you.
-- Uninstalling **does not delete** data already received by third-party
-  services and **does not cancel** your subscription, which you manage in Google
-  Play. For data held by RevenueCat or Google Analytics, write to the privacy
-  contact. Without an account, we may need to ask for information to locate it;
-  if the local identifier has already been deleted this may not be possible.
+- Files you exported or shared and calendar events must be deleted by you.
 
 ### Your rights
 
-You can request access, rectification, erasure, restriction and portability of
-your data, object to processing and withdraw consent at any time by writing to
-the privacy contact. You can also lodge a complaint with your data protection
-authority (in Italy, the
+We do not receive the data you enter in the app: you control it directly on your
+device. For messages you sent us, you can request access, rectification, erasure
+and restriction, or object to processing, by writing to the privacy contact. You
+can also lodge a complaint with your data protection authority (in Italy, the
 [Garante per la protezione dei dati personali](https://www.garanteprivacy.it)).
-
-RevenueCat and Google may process data outside the European Economic Area, with
-the safeguards described in their policies:
-[RevenueCat](https://www.revenuecat.com/privacy),
-[Google](https://policies.google.com/privacy).
 
 ### Age
 
-Gyna is intended for people aged **14 or over**, the age at which you can
-consent to digital services on your own in Italy. If the threshold is higher in
-your country and you have not reached it, usage statistics and ads require the
-consent of a parent or guardian.
+Gyna is intended for people aged **14 or over**. The app does not ask for your
+age and does not collect data from any user.
+
+### Changes
+
+If a future version introduces services that process data, this policy will be
+updated **beforehand** and, where needed, you will be asked for consent.

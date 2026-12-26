@@ -9,7 +9,7 @@ permalink: /guida/export-import-backup/
 |---|---|
 | Cambiare telefono o mettere al sicuro i dati | backup cifrato `.enc` |
 | Aprire i movimenti in un foglio di calcolo | CSV |
-| Stampare o leggere lo storico | PDF (Premium e Ultimate) |
+| Stampare o leggere lo storico | PDF |
 | Il riepilogo dell'anno | [bilancio annuo `.ods`](report-e-calendario.md) |
 
 Trovi tutto in **Impostazioni**, tranne il bilancio annuo che è nel Report. CSV, PDF e `.ods` **non sono cifrati**: scegli con cura dove salvarli.
@@ -22,9 +22,9 @@ Nella card **Backup cifrato (.enc)** tocca **Imposta** e scegli una passphrase d
 
 ### Crea un backup
 
-Tocca **Crea .enc** e salva il file fuori dal telefono, per esempio su Drive. È incluso in tutti i piani.
+Tocca **Crea .enc** e salva il file fuori dal telefono, per esempio su Drive.
 
-Con Premium e Ultimate puoi attivare anche il **backup periodico**: ogni giorno l'app salva una copia al suo interno. Comoda per tornare indietro, ma sparisce se disinstalli: ogni tanto condividi una copia all'esterno.
+Puoi attivare anche il **backup periodico**: ogni giorno l'app salva una copia al suo interno. Comoda per tornare indietro, ma sparisce se disinstalli: ogni tanto condividi una copia all'esterno.
 
 ### Ripristina
 
@@ -64,4 +64,4 @@ Le categorie sconosciute vengono segnalate nell'anteprima.
 
 ## Ricomincia da zero
 
-**Pulisci tutto** cancella movimenti, conti, prestiti, spese periodiche, voci previste e categorie personalizzate. Prima salva una copia, che puoi rimettere con **Rimetti i dati di prima**. Impostazioni, passphrase e piano restano.
+**Pulisci tutto** cancella movimenti, conti, prestiti, spese periodiche, voci previste e categorie personalizzate. Prima salva una copia, che puoi rimettere con **Rimetti i dati di prima**. Impostazioni e passphrase restano.

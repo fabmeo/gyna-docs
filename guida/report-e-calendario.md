@@ -26,6 +26,4 @@ I prelievi bancomat non compaiono, perché non sono né spese né entrate. Se us
 2. Apri la sezione **Bilancio annuo** ed esporta il foglio di calcolo `.ods`.
 3. Scegli dove salvarlo o con chi condividerlo.
 
-Ogni anno solare puoi esportarlo 3 volte con Free, 12 con Premium e senza limiti con Ultimate.
-
 Per gli altri formati vedi [Export, import e backup](export-import-backup.md).

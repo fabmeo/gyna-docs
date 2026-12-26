@@ -25,8 +25,7 @@ Qui trovi:
 - categorie e voci;
 - sicurezza: blocco dell'app e PIN di recupero;
 - aspetto: temi e riduzione degli effetti;
-- la guida introduttiva;
-- le scelte su statistiche di utilizzo e annunci con premio.
+- la guida introduttiva.
 
 ## Widget
 

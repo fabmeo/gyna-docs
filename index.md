@@ -5,11 +5,11 @@ permalink: /
 
 # Gyna
 
-Registra una spesa in pochi secondi. I tuoi movimenti restano cifrati sul telefono, senza account e senza collegare la banca.
+Registra una spesa in pochi secondi. I tuoi movimenti restano cifrati sul telefono, senza account e senza collegare la banca. Gratis e senza pubblicità.
 
 ## Guida
 
-- [Panoramica e piani](guida/panoramica.md)
+- [Panoramica](guida/panoramica.md)
 - [Primi passi](guida/primi-passi.md)
 - [Aggiungi e Home](guida/aggiungi-e-home.md)
 - [Navigazione](guida/navigazione.md)
