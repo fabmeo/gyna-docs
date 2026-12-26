@@ -27,7 +27,6 @@ descritti qui sotto, uno per uno.
 | RevenueCat e Google Play | abbonamenti e verifica del piano | aprendo l'inserimento rapido o le Impostazioni, anche senza acquisti |
 | Google Analytics 4 | statistiche di utilizzo | solo se accetti |
 | Google Mobile Ads (AdMob) | annunci con premio | stato del consenso: aprendo le Impostazioni o un'offerta premio; annuncio: solo se scegli di guardarlo |
-| Google ML Kit | lettura degli scontrini, oggi non disponibile nell'app | la libreria è inclusa nell'app e può inviare dati tecnici a Google |
 
 ### Dati sul dispositivo
 
@@ -89,14 +88,9 @@ descritti qui sotto, uno per uno.
   IP (da cui può stimare la posizione approssimativa), interazioni con
   l'annuncio e dati diagnostici, anche per finalità proprie. Gyna non gli
   invia contenuti dei tuoi movimenti.
+- Gyna chiede a Google di trattare **tutti** gli utenti come adolescenti: gli
+  annunci non sono personalizzati.
 - Base giuridica: consenso, dove richiesto.
-
-### Lettura degli scontrini (Google ML Kit)
-
-La funzione **non è disponibile** nella versione attuale, ma la libreria è
-inclusa nell'app. Secondo Google, ML Kit elabora le immagini sul dispositivo e
-può inviare a Google dati su dispositivo e app, metriche di prestazione e un
-identificativo di installazione, per diagnostica e statistiche d'uso.
 
 ### Conservazione
 
@@ -105,7 +99,7 @@ identificativo di installazione, per diagnostica e statistiche d'uso.
   all'identificativo casuale.
 - **RevenueCat:** per il tempo necessario a gestire gli abbonamenti e gli
   obblighi collegati.
-- **Google Play, AdMob e ML Kit:** secondo le regole di Google.
+- **Google Play e AdMob:** secondo le regole di Google.
 
 ### Cancellazione
 
@@ -160,7 +154,6 @@ one is described below.
 | RevenueCat and Google Play | subscriptions and plan verification | when you open quick entry or Settings, even without a purchase |
 | Google Analytics 4 | usage statistics | only if you accept |
 | Google Mobile Ads (AdMob) | rewarded ads | consent status: when you open Settings or a reward offer; ad: only if you choose to watch it |
-| Google ML Kit | receipt reading, not currently available in the app | the library is included in the app and may send technical data to Google |
 
 ### Data on your device
 
@@ -221,14 +214,9 @@ one is described below.
   which it may estimate approximate location), ad interactions and diagnostic
   data, including for its own purposes. Gyna does not send it any content of
   your transactions.
+- Gyna asks Google to treat **all** users as teenagers: ads are not
+  personalised.
 - Legal basis: consent, where required.
-
-### Receipt reading (Google ML Kit)
-
-This feature is **not available** in the current version, but the library is
-included in the app. According to Google, ML Kit processes images on the device
-and may send Google device and app information, performance metrics and an
-installation identifier, for diagnostics and usage analytics.
 
 ### Retention
 
@@ -237,7 +225,7 @@ installation identifier, for diagnostics and usage analytics.
   identifier.
 - **RevenueCat:** for as long as needed to manage subscriptions and related
   obligations.
-- **Google Play, AdMob and ML Kit:** according to Google's rules.
+- **Google Play and AdMob:** according to Google's rules.
 
 ### Deletion
 

@@ -41,8 +41,7 @@ I tuoi movimenti, importi, note e saldi no. Alcuni servizi ricevono però dati t
 
 - **RevenueCat e Google Play**, per sapere quale piano è attivo, anche se non hai acquistato nulla;
 - **Google Analytics**, per le statistiche di utilizzo, solo se accetti;
-- **Google AdMob**, per gli annunci con premio;
-- **Google ML Kit**, una libreria inclusa nell'app, può inviare dati diagnostici.
+- **Google AdMob**, per gli annunci con premio.
 
 Rifiutare statistiche e annunci non blocca nessuna funzione dell'app. I dettagli sono nella [privacy policy](../privacy.md).
 
