@@ -25,7 +25,8 @@ Qui trovi:
 - categorie e voci;
 - sicurezza: blocco dell'app e PIN di recupero;
 - aspetto: temi e riduzione degli effetti;
-- la guida introduttiva.
+- la guida introduttiva;
+- le licenze dei componenti usati.
 
 ## Widget
 
