@@ -12,7 +12,9 @@ permalink: /guida/export-import-backup/
 | Stampare o leggere lo storico | PDF |
 | Il riepilogo dell'anno | [bilancio annuo `.ods`](report-e-calendario.md) |
 
-Trovi tutto in **Impostazioni**, tranne il bilancio annuo che è nel Report. CSV, PDF e `.ods` **non sono cifrati**: scegli con cura dove salvarli.
+Trovi tutto in **Impostazioni**, tranne il bilancio annuo che è nel Report. CSV, PDF e `.ods` **non sono cifrati**: scegli con cura dove salvarli. L'app te lo ricorda prima di ogni esportazione.
+
+Per creare questi file, l'app ne tiene una copia temporanea nella propria memoria. La cancella al primo riavvio completo o con **Pulisci tutto**.
 
 ## Backup cifrato
 
@@ -44,7 +46,7 @@ Gli aggiornamenti dallo store conservano i dati. Li perdi invece se:
 
 In questi casi crea prima un `.enc` e salvalo altrove.
 
-La Home ti ricorda di fare un backup dopo un certo numero di movimenti. Puoi cambiare la frequenza in **Promemoria backup**.
+La Home ti ricorda di fare un backup dopo un certo numero di movimenti. Puoi cambiare la frequenza in **Promemoria backup**. Conta solo il backup cifrato, perché CSV, PDF e `.ods` non bastano a ripristinare tutto.
 
 ## Esporta in CSV
 

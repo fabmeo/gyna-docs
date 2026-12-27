@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy — Gyna
 
-*Ultimo aggiornamento: 26 dicembre 2026*
+*Ultimo aggiornamento: 27 dicembre 2026*
 
 ## Italiano
 
@@ -26,7 +26,9 @@ statistiche di utilizzo.
 - **File esportati e backup:** CSV, PDF, `.ods` e backup `.enc` escono dall'app
   solo se scegli tu di condividerli o salvarli altrove. CSV, PDF e `.ods` non
   sono cifrati. Se li salvi in un servizio cloud, valgono le regole di quel
-  servizio.
+  servizio. Le copie temporanee usate per esportarli o importarli restano nella
+  memoria privata dell'app e vengono cancellate al riavvio dell'app o con
+  "Pulisci tutto".
 - **Calendario:** se aggiungi un prestito al calendario, l'app chiede il
   permesso e crea un evento. Se il tuo calendario è sincronizzato, l'evento
   segue le regole del servizio che usi (ad esempio Google Calendar).
@@ -96,7 +98,9 @@ statistics.
 - **Exported files and backups:** CSV, PDF, `.ods` and `.enc` backups leave the
   app only if you choose to share them or save them elsewhere. CSV, PDF and
   `.ods` files are not encrypted. If you save them to a cloud service, that
-  service's rules apply.
+  service's rules apply. The temporary copies used to export or import them stay
+  in the app's private storage and are deleted when the app restarts or when you
+  use "Clear everything".
 - **Calendar:** if you add a loan to your calendar, the app asks for permission
   and creates an event. If your calendar is synced, the event follows the rules
   of the service you use (for example Google Calendar).

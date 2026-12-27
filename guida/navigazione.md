@@ -19,8 +19,8 @@ Le **Previsioni** si aprono dal riquadro **Prossimi 30 giorni**.
 
 Qui trovi:
 
-- export, import e promemoria dei backup;
 - backup cifrato;
+- export, import e promemoria dei backup;
 - **Pulisci tutto**, per ripartire da zero;
 - categorie e voci;
 - sicurezza: blocco dell'app e PIN di recupero;
