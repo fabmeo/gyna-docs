@@ -23,6 +23,10 @@ Se è ancora salvata sul telefono con cui hai creato il backup, lì il file si a
 2. Salvalo fuori dal telefono, per esempio su Drive.
 3. Sul nuovo telefono apri **Impostazioni** e tocca **Ripristina .enc**.
 
+## Gyna è bloccata e non riesco a entrare
+
+Se hai tolto il PIN dal telefono, impostane uno nelle impostazioni di Android e riapri Gyna: il blocco dell'app usa quello del telefono.
+
 ## Gyna invia i miei dati a qualcuno?
 
 No. L'app non invia nulla: movimenti, importi, note e saldi restano sul telefono. Escono solo i file che decidi tu di esportare o condividere. I dettagli sono nella [privacy policy](../privacy.md).

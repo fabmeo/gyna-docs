@@ -42,7 +42,7 @@ Il backup contiene movimenti, categorie, conti, prestiti, spese periodiche, voci
 Gli aggiornamenti dallo store conservano i dati. Li perdi invece se:
 
 - disinstalli l'app, comprese le copie interne;
-- passi a un nuovo telefono senza un backup: Google non ripristina i dati di Gyna.
+- passi a un nuovo telefono senza un backup: né Google né il trasferimento tra telefoni portano con sé i dati di Gyna.
 
 In questi casi crea prima un `.enc` e salvalo altrove.
 

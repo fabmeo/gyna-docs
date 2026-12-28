@@ -32,7 +32,7 @@ I soldi passano dal conto ai contanti: il totale non cambia. Se non hai un conto
 2. Salva: lo trovi tra i prestiti aperti.
 3. Quando è chiuso tocca **✓ Estinto**.
 
-Un prestito cambia il saldo del conto, ma non entra tra spese ed entrate. Con **📅 Calendario** puoi aggiungerlo al calendario del telefono.
+Un prestito cambia il saldo del conto, ma non entra tra spese ed entrate. Con **📅 Calendario** si apre l'app calendario del telefono con il promemoria già compilato: controllalo e salvalo da lì.
 
 ## Spese periodiche
 
