@@ -7,7 +7,7 @@ permalink: /supporto/
 
 Prima di scrivere, dai un'occhiata alle [domande frequenti](guida/domande-frequenti.md).
 
-**Contatto:** [DA COMPILARE: indirizzo e-mail]
+**Contatto:** gynapp03@gmail.com
 
 ## Cosa indicare
 

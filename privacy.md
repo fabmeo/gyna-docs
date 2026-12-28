@@ -5,13 +5,13 @@ permalink: /privacy/
 
 # Privacy Policy — Gyna
 
-*Ultimo aggiornamento: 27 dicembre 2026*
+*Ultimo aggiornamento: 28 dicembre 2026*
 
 ## Italiano
 
-**Titolare del trattamento:** [DA COMPILARE: nome e cognome o ragione sociale]
+**Titolare del trattamento:** Alice Meoli
 
-**Contatto privacy:** [DA COMPILARE: indirizzo e-mail]
+**Contatto privacy:** gynapp03@gmail.com
 
 Gyna è un'applicazione per tenere traccia delle spese personali. **Non raccoglie
 e non invia dati**: movimenti, conti, saldi, prestiti, note e categorie restano
@@ -81,9 +81,9 @@ sarà aggiornata **prima** e, dove serve, ti verrà chiesto il consenso.
 
 ## English
 
-**Data controller:** [TO BE FILLED: full name or company name]
+**Data controller:** Alice Meoli
 
-**Privacy contact:** [TO BE FILLED: e-mail address]
+**Privacy contact:** gynapp03@gmail.com
 
 Gyna is an app for keeping track of personal expenses. **It does not collect or
 send data**: transactions, accounts, balances, loans, notes and categories stay
