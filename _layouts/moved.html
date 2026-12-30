@@ -1,0 +1,16 @@
+{%- assign target = "https://gynapp03-sketch.github.io/gyna-docs" | append: page.permalink -%}
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }}</title>
+    <link rel="canonical" href="{{ target }}">
+    <meta http-equiv="refresh" content="0; url={{ target }}">
+  </head>
+  <body style="font-family: sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem">
+    <h1>{{ page.title | escape }}</h1>
+    <p>Questa pagina si è spostata. / This page has moved.</p>
+    <p><a href="{{ target }}">{{ target }}</a></p>
+  </body>
+</html>

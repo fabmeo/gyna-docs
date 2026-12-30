@@ -1,7 +1,7 @@
 # gyna-docs
 
-Sito pubblico di Gyna: guida all'uso, supporto e privacy policy.
+Il sito di Gyna si è spostato: <https://gynapp03-sketch.github.io/gyna-docs/>.
 
-I file sono **generati**: le modifiche fatte qui vengono sovrascritte alla copia successiva.
+Queste pagine rimandano solo al nuovo indirizzo. Non aggiornarle.
 
 © Gyna. Tutti i diritti riservati.
